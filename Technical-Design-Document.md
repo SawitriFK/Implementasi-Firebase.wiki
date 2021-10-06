@@ -1,8 +1,9 @@
 # Content version history
 |Time|Ver|Author|Changes|
 |:----------|:----------|:----------|:----------|
-|Time|Ver|Author|Changes|
-|Time|Ver|Author|Changes|
+|12 - 09 -2021|V0.0|Sawitri FK.|Initial Document Core Gameplay|
+|03 - 10 -2021|V0.1|Sawitri FK.|Penambahan fitur: save/load user progress (local)|
+|03 - 10 -2021|V0.1|Sawitri FK.|Penambahan fitur: save/load user progress (cloud) & setup firebase analytics|
 
 
 # 1. Introduction
@@ -115,9 +116,9 @@ Solution 1 dipakai karena firebase merupakan layanan yang mudah digunakan oleh p
 ![activity diagram-Page-1 drawio](https://user-images.githubusercontent.com/49214794/136229037-d8dc8b18-f60c-454f-8bcb-8015aaa45c4a.png)
 
 
-# 3. Administrative Data
+# 4. Administrative Data
 
-## 3.1. Cloud Storage
+## 4.1. Cloud Storage
 |Item|Value|Note|
 |:----------|:----------|:----------|
 |Cloud Save|Firebase||
@@ -127,14 +128,14 @@ Solution 1 dipakai karena firebase merupakan layanan yang mudah digunakan oleh p
 |Email|sawitrifinak@gmail.com||
 
 
-# 4. Reusable Codes
+# 5. Reusable Codes
 
-## 4.1. Data Manager
+## 5.1. Data Manager
 
-### 4.1.1. Description
+### 5.1.1. Description
 Modul ini digunakan untuk mengimplementasikan penyimpanan berbasis clouddan . Dalam modul ini di terdiri fungsi untuk menentukan penyimpanan dilakukan secara local atau disimpan melalui firebase.
 Modul ini terdiri dari class bernama UserDataManager.cs
 
-### 4.1.2. How to Use
+### 5.1.2. How to Use
 Saat dilakuakn penyimpanan dari session pemain ke cloud ataupun local, dapat dipanggil modul tersebut. Terutama pada fungsi save(), bila fungsi tersebut bernilai true maka akan disimpan melalui cloud
 
