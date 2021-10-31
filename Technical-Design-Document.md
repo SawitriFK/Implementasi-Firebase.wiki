@@ -113,7 +113,7 @@ Solution 1 dipakai karena firebase merupakan layanan yang mudah digunakan oleh p
 ![Class Diagram (1)](https://user-images.githubusercontent.com/49214794/136228774-2586214c-c0b7-4001-b8cc-df85c30b713b.jpg)
 
 ## 2.2. Activity Diagram
-![activity diagram-Page-1 drawio](https://user-images.githubusercontent.com/49214794/136229037-d8dc8b18-f60c-454f-8bcb-8015aaa45c4a.png)
+![activity diagram-Page-1 drawio (1)](https://user-images.githubusercontent.com/49214794/139586801-6538082a-d828-4d3d-b341-812d18ee03c7.png)
 
 
 # 4. Administrative Data
