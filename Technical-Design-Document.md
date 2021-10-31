@@ -110,7 +110,7 @@ Solution 1 dipakai karena firebase merupakan layanan yang mudah digunakan oleh p
 # 2. Technical Design
 
 ## 2.1. Class Diagram
-![Class Diagram (1)](https://user-images.githubusercontent.com/49214794/136228774-2586214c-c0b7-4001-b8cc-df85c30b713b.jpg)
+![Class Diagram drawio](https://user-images.githubusercontent.com/49214794/139586859-923f6b0f-a201-4e81-941e-65df3d6ee9ad.png)
 
 ## 2.2. Activity Diagram
 ![activity diagram-Page-1 drawio (1)](https://user-images.githubusercontent.com/49214794/139586801-6538082a-d828-4d3d-b341-812d18ee03c7.png)
